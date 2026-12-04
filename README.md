@@ -1,5 +1,8 @@
 # WarAnt 👑🐜
 
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/warant.svg)](https://github.com/partrita/warant/blob/main/LICENSE)
+
 **WarAnt** is a real-time multiplayer browser strategy game where you play as an **ant queen**, inspired by classic 4X space strategy games like OGame. Expand your underground nest, build mushroom farms and dew collectors, hatch specialized ant castes, scout and hunt dangerous wild insects, raid rival colonies, and wage epic 72-hour alliance wars.
 
 [한국어 README](README.ko.md)

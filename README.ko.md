@@ -1,5 +1,8 @@
 # WarAnt 👑🐜
 
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/warant.svg)](https://github.com/partrita/warant/blob/main/LICENSE)
+
 **WarAnt**은 OGame과 같은 고전 4X 웹 전략 게임에서 영감을 받은, **여왕개미** 시점의 실시간 멀티플레이어 전략 웹 게임입니다. 지하 둥지를 확장하고, 버섯 농장과 이슬 수집기를 건설하며, 특화된 개미 군세를 부화시키고, 위험한 야생 곤충을 정찰 및 사냥하며, 라이벌 둥지를 약탈하고 72시간 동맹 전쟁을 통해 제국을 건설하세요.
 
 [English README](README.md)
